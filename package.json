@@ -1,0 +1,9 @@
+{
+  "name": "dsh-launcher",
+  "version": "1.0.0",
+  "description": "Windows launcher for DeepSeek Harness: boots the web server, registers with a multi-host relay broker, establishes an SSH reverse tunnel, and opens the browser. Sanitized — no hardcoded secrets.",
+  "license": "MIT",
+  "files": ["launch-dsh.ps1", "README.md", "LICENSE"],
+  "keywords": ["deepseek-harness", "dsh", "launcher", "relay", "tunnel", "windows", "powershell"],
+  "engines": { "node": ">=18" }
+}
